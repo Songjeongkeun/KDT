@@ -116,3 +116,64 @@ shape/
 *.textClipping
 
 /자기소개서 특강/
+
+# Local credentials (keep sanitized .env.example files under version control)
+.envrc
+.streamlit/secrets.toml
+.aws/
+.azure/
+.ssh/
+.config/gcloud/
+credentials.json
+client_secret*.json
+service_account*.json
+service-account*.json
+token.json
+tokens.json
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+
+# Local databases and SQLite journal files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Python test, packaging, and training artifacts
+.tox/
+.nox/
+.hypothesis/
+.coverage.*
+htmlcov/
+.ipython/
+wandb/
+mlruns/
+mlartifacts/
+*.ckpt
+*.safetensors
+
+# Local web build and deployment state
+*.tsbuildinfo
+.vercel/
+.netlify/
+
+# Agent recordings and generated results; keep notebooks and source code
+/14_AGENT/meeting.wav
+/14_AGENT/meeting_16k_mono.wav
+/14_AGENT/output/
+/14_AGENT/.langgraph_api/
+
+# macOS metadata and editor temporary files
+._*
+*.swo
