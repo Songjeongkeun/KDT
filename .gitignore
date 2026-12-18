@@ -1,3 +1,11 @@
+# Exam datasets, local models and generated artifacts
+/시험/*/data/
+/시험/*/model/
+/시험/*/output/
+/시험/*/outputs/
+/시험/*/chroma*/
+/시험/GAN_RNN/leather/
+
 # Operating system and editor files
 .DS_Store
 Thumbs.db
