@@ -7,7 +7,18 @@ const PORT = 3000
 
 app.use(express.json())
 
-const url = "mongodb://eiruubp:dlffpdlxodml@ac-oqayn0t-shard-00-00.tj7kotr.mongodb.net:27017,ac-oqayn0t-shard-00-01.tj7kotr.mongodb.net:27017,ac-oqayn0t-shard-00-02.tj7kotr.mongodb.net:27017/?ssl=true&replicaSet=atlas-ynru9s-shard-0&authSource=admin&appName=Cluster0"
+// 접속 주소는 .env 파일의 MONGODB_URL에서 읽는다 (.env.example 참고)
+try {
+    process.loadEnvFile(`${__dirname}/.env`)
+} catch {
+    // .env 파일이 없으면 이미 설정된 환경변수를 사용
+}
+
+const url = process.env.MONGODB_URL
+
+if (!url) {
+    throw new Error("MONGODB_URL 환경변수를 설정해주세요.")
+}
 
 const client = new MongoClient(url)
 
